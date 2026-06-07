@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "edge-node": {
+      "type": "http",
+      "url": "http://<PHONE-MAGICDNS>:8765/mcp",
+      "headers": {
+        "Authorization": "Bearer REPLACE_WITH_YOUR_EDGE_TOKEN"
+      }
+    }
+  }
+}

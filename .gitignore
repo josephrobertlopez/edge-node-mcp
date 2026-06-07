@@ -1,0 +1,28 @@
+# secrets — never commit a real token or filled config
+.env
+*.token
+.edge_token
+examples/mcp.client.json
+mcp.client.json
+
+# the cross-compiled EdgeTPU binary ships as a GitHub Release asset, not a git blob
+label_image
+label_image_arm64
+*.arm64
+
+# models (large; document how to fetch instead)
+*.tflite
+*.litertlm
+*.bin
+
+# build intermediates from the NDK cross-compile
+tflite_build/
+tensorflow/
+android-ndk-*/
+*.zip
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
