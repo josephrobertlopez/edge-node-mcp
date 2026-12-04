@@ -7,7 +7,7 @@ bound to the tailnet interface (NOT 0.0.0.0). Reuses rag_cli for embeddings + ge
 
 Run via run_edge_node.sh (sets env, wake-lock, restart supervisor). See README_EDGE.md.
 """
-import os, sys, glob, time, json, signal, subprocess, fnmatch, shutil
+import os, sys, glob, time, json, subprocess, shutil
 
 # ───────────────────────────── config (env, defaults here) ─────────────────────────────
 EDGE_TOKEN        = os.environ.get("EDGE_TOKEN")                       # REQUIRED (fail fast)
